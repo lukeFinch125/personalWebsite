@@ -1,13 +1,15 @@
+import { ContactMe } from "./contact-button"
 import { GithubButton } from "./github-button"
+import { LinkedinButton } from "./linkedin-button"
 
 export const Navbar = () => {
     return (
         <nav className="flex justify-center pt-2 gap-6">
             <div>
-                Luke Finch
+                <ContactMe />
             </div>
             <div>
-                Linkedin
+                <LinkedinButton />
             </div>
             <div>
                 <GithubButton />
